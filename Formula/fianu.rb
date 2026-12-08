@@ -7,22 +7,22 @@ class Fianu < Formula
   on_macos do
     on_arm do
       url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Darwin_arm64.tar.gz"
-      sha256 "a2776d9a2f3f81a1fa5b64c00ac109a8717bb1d86c7a9f7c4994827ca096aca5"
+      sha256 "39b3288922d218e9808fba8814c59f2e77655fd1b6fc436fca8024089f2939e5"
     end
     on_intel do
       url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Darwin_x86_64.tar.gz"
-      sha256 "59e565bbdf2d906befb2ced8bac9f27f8ffd7a302af22cf24adfd446ded8f84e"
+      sha256 "5a406a70583411e2d1f015366efe9262e6edf53ba11d0b9d0df12ebcdffdf5e1"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Linux_arm64.tar.gz"
-      sha256 "aa69caedb0c438e12edcd9069f7b73255d2433739b878d71bb8a26cb68b61968"
+      sha256 "4abfbef7884e9a846c1807275a25dc869c9e61aad8de63096ef9970239a76e36"
     end
     on_intel do
       url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Linux_x86_64.tar.gz"
-      sha256 "3ecb8f0248b0ec769729ba89ce293196b1ecb17d8f17168106a2d0beff469dd7"
+      sha256 "77dd8ea4a9f8729b92fdab124e36e4042d3a183cf1960624860d00b4471fcc3e"
     end
   end
 
