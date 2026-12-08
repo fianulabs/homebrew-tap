@@ -2,27 +2,27 @@
 class Fianu < Formula
   desc "Fianu CLI — DevOps, gating, and security operations for the Fianu platform"
   homepage "https://fianu.io"
-  version "1.9.84"
+  version "1.9.85"
 
   on_macos do
     on_arm do
-      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.84/cli_Darwin_arm64.tar.gz"
-      sha256 "3286c37ff4609ab621c1cee6959e865fedff22c2ea64bc71d7e73b2a76b6eaf1"
+      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Darwin_arm64.tar.gz"
+      sha256 "bf6f3a6739dfb06a2b6858383e51e57675596e42e120ecc9939a7919ae8e626b"
     end
     on_intel do
-      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.84/cli_Darwin_x86_64.tar.gz"
-      sha256 "e8cb9d8292997ae289bcd88fb027309d0adca8fde505ca1a20d5df7a1ca7b18d"
+      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Darwin_x86_64.tar.gz"
+      sha256 "8daf97536279cbc67525ddb7f38c5a18feee4ddc986854123289f30cd44f5f1e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.84/cli_Linux_arm64.tar.gz"
-      sha256 "acd0f2c58bfaa8919ac3cbf3843061e2d7f7dc6c2157cc258bbaca3028b0c1e0"
+      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Linux_arm64.tar.gz"
+      sha256 "43638fdb854c75d2f561eb2f672b0b867d25fcd72c7a56370dd5565216e7cd26"
     end
     on_intel do
-      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.84/cli_Linux_x86_64.tar.gz"
-      sha256 "7fb4bc4e4acd56a1b481cc91e88f924ebd6d524b41a84457c7e7e9ab82555ae7"
+      url "https://github.com/fianulabs/homebrew-tap/releases/download/v1.9.85/cli_Linux_x86_64.tar.gz"
+      sha256 "e65fa2c0ddad9288dc14cf62a75834e4b0f6321e6a56e562b652cf46c51e0b2c"
     end
   end
 
